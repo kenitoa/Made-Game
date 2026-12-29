@@ -10,6 +10,10 @@
 
 ## Astranoid · 달 뒷면 기지 탐사
 
+![아스트라가 달 기지의 거주 링을 바라보는 3인칭 플레이 화면](https://raw.githubusercontent.com/kenitoa/Made-Game/aa32cd5e1d71219c9f259f3e9c67a0392fb0690e/docs/astranoid-0.9-density-view.webp)
+
+*Astranoid 0.9 실제 웹 플레이 화면. 거주 링과 탐사 목표가 보입니다.*
+
 **전력 이상으로 설비와 통신이 멈춘 달 기지. 설비 기록관 아스트라가 되어 승무원을 만나고, 흩어진 기록을 모아 기지를 다시 연결합니다.**
 
 - **지형을 타는 3인칭 이동.** 능선을 따라 뛰고, 높은 곳에서 점프한 뒤 활공해 계곡을 건너세요. 방문한 거점을 연결해 다음 탐사 동선을 짤 수 있습니다.
@@ -22,6 +26,10 @@
 [게임 브랜치](https://github.com/kenitoa/Made-Game/tree/3DGame-Astro) · [웹 실행과 Unreal 안내](https://github.com/kenitoa/Made-Game/blob/3DGame-Astro/Unreal/README.md) · [세계관과 기획](https://github.com/kenitoa/Made-Game/blob/3DGame-Astro/PRD.md)
 
 ## MuWorld · 연습, 채보 제작, 리듬 대전
+
+![MuWorld 버전 2 곡 목록과 앨범 아트, 난이도 선택 화면](https://raw.githubusercontent.com/kenitoa/Made-Game/c64c32646b28fc2221223f09643fd1da3192e3df/version-2/media/image.png)
+
+*MuWorld 버전 2의 곡 선택 화면. 곡 정보와 난이도를 확인한 뒤 플레이합니다.*
 
 **판정선에 도착하는 노트에 맞춰 키를 누르는 Windows 리듬게임입니다.** 세 버전은 정밀 연습, 내 음악으로 만드는 채보, 같은 네트워크에서의 대전에 각각 초점을 맞춥니다.
 
@@ -36,6 +44,10 @@
 [세 버전 폴더 보기](https://github.com/kenitoa/Made-Game/tree/MuWorld)
 
 ## 회사키우기 · 작은 사무실에서 자사 상장까지
+
+![회사키우기의 초기 사무실, 회사 현금과 확장 조건 화면](https://raw.githubusercontent.com/kenitoa/Made-Game/c310686f68ee0a9594ff612ff7e07515d8cfa634/docs/screenshots/office.webp)
+
+*회사를 설립한 직후의 실제 플레이 화면. 지원금, 운영 메뉴, 사무실 확장 조건을 한눈에 볼 수 있습니다.*
 
 **처음에는 매니저 한 명을 채용하는 일부터. 영업·개발·납품을 조율해 계약을 이행하고, 번 돈을 사람과 제품에 다시 투자해 회사를 키우세요.**
 
