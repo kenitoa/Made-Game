@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0b15">
+  <meta name="description" content="MuWorld는 4키와 6키로 즐기는 웹 리듬게임입니다.">
+  <title>MuWorld · Rhythm Game</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/main.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#select" aria-label="MuWorld 홈"><span class="brand-mark" aria-hidden="true">M</span><span>Mu<span>World</span></span></a>
+      <nav class="tabs" aria-label="게임 메뉴">
+        <a class="tab active" href="#select" data-view="select" aria-current="page">곡 선택</a>
+        <a class="tab" href="#records" data-view="records">기록</a>
+        <a class="tab" href="#help" data-view="help">플레이 방법</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button audio-settings" type="button" aria-label="오디오 설정"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="8" cy="6" r="2.3" fill="var(--surface, #181521)"/><circle cx="16" cy="12" r="2.3" fill="var(--surface, #181521)"/><circle cx="10" cy="18" r="2.3" fill="var(--surface, #181521)"/></svg><span>설정</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="select-view" class="view" aria-labelledby="song-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">ELECTRONIC · MUWORLD ORIGINAL</div>
+          <h1 id="song-title">PRISM<br>BREAK</h1>
+          <div class="hero-meta">
+            <span class="meta-pill" data-track-tempo></span>
+            <span class="meta-pill" data-track-length></span>
+            <button type="button" id="preview-button" class="preview-button" aria-pressed="false">▶ 미리 듣기</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="library-head">
+        <h2>트랙 목록</h2>
+        <span class="count-label">1곡</span>
+      </div>
+      <div class="setup-grid">
+        <article class="track-card">
+          <div class="track-art" aria-hidden="true"></div>
+          <div class="track-info">
+            <h3 class="track-title">PRISM BREAK</h3>
+            <p>MuWorld Original</p>
+            <div class="track-stats"><span data-track-tempo></span><span data-track-length></span></div>
+          </div>
+          <span class="track-selected" aria-label="선택된 트랙">✓</span>
+        </article>
+
+        <section class="config-card" aria-labelledby="config-title">
+          <div class="config-head">
+            <h2 id="config-title">플레이 설정</h2>
+            <span id="note-count"></span>
+          </div>
+          <div class="mode-options" role="group" aria-label="입력 모드">
+            <button type="button" class="mode-button" data-lanes="4" aria-pressed="true"><span class="mode-number">4K</span><span class="mode-name">NORMAL</span></button>
+            <button type="button" class="mode-button" data-lanes="6" aria-pressed="false"><span class="mode-number">6K</span><span class="mode-name">HARD</span></button>
+          </div>
+          <div class="config-line">
+            <span>노트 속도</span>
+            <div class="speed-control">
+              <button type="button" class="step-button" id="speed-down" aria-label="노트 속도 낮추기">−</button>
+              <output id="speed-value" aria-live="polite">1.0×</output>
+              <button type="button" class="step-button" id="speed-up" aria-label="노트 속도 높이기">+</button>
+            </div>
+          </div>
+          <div class="config-line"><span>입력 키</span><div class="key-preview" id="key-preview"></div></div>
+          <button type="button" id="start-button" class="primary-button"><span aria-hidden="true">▶</span> 플레이 시작</button>
+          <p id="select-notice" class="notice" role="status" hidden></p>
+        </section>
+      </div>
+    </section>
+
+    <section id="play-view" class="view" aria-labelledby="play-title" hidden>
+      <header class="play-head">
+        <button type="button" id="back-button" class="back-button">← 곡 선택</button>
+        <div class="play-title"><strong id="play-title">PRISM BREAK</strong><span id="live-mode"></span></div>
+        <button type="button" id="pause-button" class="back-button">일시정지</button>
+      </header>
+      <div class="play-layout">
+        <aside class="play-side" aria-label="실시간 점수">
+          <div class="live-stat"><span>SCORE</span><strong id="live-score">0000000</strong></div>
+          <div class="live-stat"><span>MAX COMBO</span><strong id="live-max-combo">0</strong></div>
+        </aside>
+        <div class="highway-wrap">
+          <div class="progress-track" role="progressbar" id="progress-track" aria-label="곡 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
+          <canvas class="highway-canvas" id="highway" aria-label="리듬게임 노트 레인"></canvas>
+          <div class="touch-keys" id="touch-keys" role="group" aria-label="레인 입력"></div>
+          <div class="play-overlay" id="play-overlay" hidden>
+            <div class="overlay-content">
+              <p class="section-kicker" id="overlay-label"></p>
+              <strong id="overlay-title"></strong>
+              <div class="result-actions" id="pause-actions" hidden>
+                <button type="button" id="resume-button" class="primary-button">계속하기</button>
+                <button type="button" id="restart-button" class="back-button">다시 시작</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="play-side right" aria-label="실시간 정확도">
+          <div class="live-stat"><span>ACCURACY</span><strong id="live-accuracy">100.00%</strong></div>
+          <div class="live-stat"><span>TIME</span><strong id="live-time">0:00</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="result-view" class="view" aria-labelledby="result-title" hidden>
+      <article class="result-card">
+        <header class="result-heading">
+          <div><p class="section-kicker">RESULT</p><h1 id="result-title">PRISM BREAK</h1><p id="result-mode"></p></div>
+          <strong class="grade-letter" id="result-grade" aria-label="등급"></strong>
+        </header>
+        <div class="result-grid">
+          <div class="metric"><span>SCORE</span><strong class="score-value" id="result-score"></strong></div>
+          <div class="metric"><span>ACCURACY</span><strong id="result-accuracy"></strong></div>
+          <div class="metric"><span>MAX COMBO</span><strong id="result-combo"></strong></div>
+          <div class="metric"><span>PERFECT</span><strong id="result-perfect"></strong></div>
+          <div class="metric"><span>GREAT</span><strong id="result-great"></strong></div>
+          <div class="metric"><span>GOOD</span><strong id="result-good"></strong></div>
+          <div class="metric"><span>MISS</span><strong id="result-miss"></strong></div>
+        </div>
+        <p class="notice" id="result-notice" hidden></p>
+        <div class="result-actions">
+          <button type="button" id="result-back" class="back-button">곡 선택</button>
+          <button type="button" id="retry-button" class="primary-button">다시 플레이</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="records-view" class="view" aria-labelledby="records-title" hidden>
+      <article class="panel">
+        <p class="section-kicker">RECORDS</p>
+        <h1 id="records-title">최고 기록</h1>
+        <p>PRISM BREAK의 모드별 최고 점수입니다.</p>
+        <div class="record-grid" id="record-list"></div>
+      </article>
+    </section>
+
+    <section id="help-view" class="view" aria-labelledby="help-title" hidden>
+      <article class="panel">
+        <p class="section-kicker">HOW TO PLAY</p>
+        <h1 id="help-title">플레이 방법</h1>
+        <div class="help-grid">
+          <div><h2>4K · NORMAL</h2><p><kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> <kbd>K</kbd></p></div>
+          <div><h2>6K · HARD</h2><p><kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></p></div>
+          <div><h2>노트 판정</h2><p>노트가 판정선에 닿을 때 해당 키를 누르세요. 롱노트는 끝이 판정선에 닿을 때까지 누르세요.</p></div>
+          <div><h2>터치와 일시정지</h2><p>터치 화면에서는 레인 아래 버튼을 사용하세요. <kbd>Esc</kbd>로 플레이를 일시정지하거나 이어서 진행할 수 있습니다.</p></div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>MuWorld</span><span>키보드 · 멀티터치 지원</span>
+  </footer>
+
+  <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+    <form method="dialog">
+      <h2 id="settings-title">오디오 설정</h2>
+      <label class="settings-line" for="volume">음량 <output id="volume-value" for="volume"></output></label>
+      <input type="range" id="volume" min="0" max="100" step="1">
+      <label class="settings-line" for="offset">판정선 오프셋 <output id="offset-value" for="offset"></output></label>
+      <input type="range" id="offset" min="-200" max="200" step="5">
+      <p>음악이 판정선보다 늦게 들리면 값을 높여 보세요. 변경은 다음 플레이부터 적용됩니다.</p>
+      <button type="submit" class="primary-button">완료</button>
+    </form>
+  </dialog>
+  <audio id="track-audio" preload="none"></audio>
+</body>
+</html>
