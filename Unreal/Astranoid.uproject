@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.7",
+  "Category": "Games",
+  "Modules": [
+    { "Name": "Astranoid", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "AstranoidEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "PixelStreaming2", "Enabled": true },
+    { "Name": "ProceduralMeshComponent", "Enabled": true }
+  ],
+  "TargetPlatforms": ["Windows"]
+}

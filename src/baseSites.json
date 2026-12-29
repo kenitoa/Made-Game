@@ -1,0 +1,132 @@
+[
+  {
+    "id": "B-terminal",
+    "zone": "H",
+    "kind": "construction",
+    "label": "기지 관리",
+    "x": 4,
+    "z": 8.4,
+    "radius": 2.8,
+    "model": "terminal"
+  },
+  {
+    "id": "B-supply",
+    "zone": "H",
+    "kind": "construction",
+    "label": "서쪽 보급품",
+    "x": 3,
+    "z": 14,
+    "radius": 2.8,
+    "model": "box"
+  },
+  {
+    "id": "B-cache",
+    "zone": "S",
+    "kind": "construction",
+    "label": "능선 회수함",
+    "x": -68,
+    "z": 6,
+    "radius": 2.8,
+    "model": "box"
+  },
+  {
+    "id": "B-rail",
+    "zone": "R",
+    "kind": "construction",
+    "label": "레일 회수함",
+    "x": 84,
+    "z": 19,
+    "radius": 2.8,
+    "model": "box"
+  },
+  {
+    "id": "B-wave",
+    "zone": "O",
+    "kind": "construction",
+    "label": "안테나 회수함",
+    "x": -8,
+    "z": -88,
+    "radius": 2.8,
+    "model": "box"
+  },
+  {
+    "id": "D-1",
+    "zone": "R",
+    "kind": "construction",
+    "label": "동력 시험 회로",
+    "x": 72,
+    "z": 21,
+    "radius": 2.8,
+    "model": "terminal"
+  },
+  {
+    "id": "D-2",
+    "zone": "R",
+    "kind": "construction",
+    "label": "통신 시험 회로",
+    "x": 85,
+    "z": -1,
+    "radius": 2.8,
+    "model": "terminal"
+  },
+  {
+    "id": "W-1",
+    "zone": "S",
+    "kind": "construction",
+    "label": "풍향 표지 1",
+    "x": -61,
+    "z": 21,
+    "radius": 2.8,
+    "model": "sensor"
+  },
+  {
+    "id": "W-2",
+    "zone": "S",
+    "kind": "construction",
+    "label": "풍향 표지 2",
+    "x": -78,
+    "z": 17,
+    "radius": 2.8,
+    "model": "sensor"
+  },
+  {
+    "id": "W-3",
+    "zone": "S",
+    "kind": "construction",
+    "label": "풍향 표지 3",
+    "x": -99,
+    "z": 6,
+    "radius": 2.8,
+    "model": "sensor"
+  },
+  {
+    "id": "B-fan",
+    "zone": "S",
+    "kind": "construction",
+    "label": "능선 송풍기",
+    "x": -88,
+    "z": 20,
+    "radius": 2.8,
+    "model": "terminal"
+  },
+  {
+    "id": "P2-yard",
+    "zone": "R",
+    "kind": "construction",
+    "label": "폐정비장",
+    "x": 116,
+    "z": -17,
+    "radius": 2.8,
+    "model": "terminal"
+  },
+  {
+    "id": "P2-hill",
+    "zone": "H",
+    "kind": "construction",
+    "label": "남쪽 고지 기지",
+    "x": 4,
+    "z": 114,
+    "radius": 2.8,
+    "model": "terminal"
+  }
+]

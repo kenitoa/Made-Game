@@ -1,0 +1,2712 @@
+[
+  {
+    "id": "H01",
+    "zone": "H",
+    "kind": "npc",
+    "label": "서린",
+    "x": -4.6,
+    "z": 78,
+    "radius": 3.4,
+    "model": "serin"
+  },
+  {
+    "id": "H02",
+    "zone": "H",
+    "kind": "door",
+    "label": "에어록",
+    "x": 12,
+    "z": 51,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "H03",
+    "zone": "H",
+    "kind": "console",
+    "label": "통합 기록실",
+    "x": 0,
+    "z": 24,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "H04",
+    "zone": "H",
+    "kind": "crate",
+    "label": "보급 상자",
+    "x": 23,
+    "z": 63,
+    "radius": 3.4,
+    "model": "box"
+  },
+  {
+    "id": "H05",
+    "zone": "H",
+    "kind": "console",
+    "label": "예비 배전반",
+    "x": 29,
+    "z": 42,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "H06",
+    "zone": "H",
+    "kind": "view",
+    "label": "관측창",
+    "x": -18,
+    "z": 80,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "H-garam",
+    "zone": "H",
+    "kind": "npc",
+    "label": "가람",
+    "x": 8,
+    "z": 45,
+    "radius": 3.4,
+    "model": "garam"
+  },
+  {
+    "id": "H-O",
+    "zone": "H",
+    "kind": "exit",
+    "label": "관측구 방면",
+    "x": -24,
+    "z": 27,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "H-R",
+    "zone": "H",
+    "kind": "exit",
+    "label": "격납구 직결",
+    "x": 38,
+    "z": 47,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "S01",
+    "zone": "S",
+    "kind": "npc",
+    "label": "다온 · 무전",
+    "x": -72,
+    "z": 11,
+    "radius": 3.4,
+    "model": "bot"
+  },
+  {
+    "id": "S02",
+    "zone": "S",
+    "kind": "console",
+    "label": "집전기 점검실",
+    "x": -80,
+    "z": -3,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "S03",
+    "zone": "S",
+    "kind": "view",
+    "label": "로버 주행 흔적",
+    "x": -53,
+    "z": 3,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "S04",
+    "zone": "S",
+    "kind": "relay",
+    "label": "측량 스캐너",
+    "x": -96,
+    "z": 16,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "S05",
+    "zone": "S",
+    "kind": "console",
+    "label": "패널 추적기",
+    "x": -99,
+    "z": -19,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "S06",
+    "zone": "S",
+    "kind": "view",
+    "label": "능선 전망대",
+    "x": -111,
+    "z": 29,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "S-H",
+    "zone": "S",
+    "kind": "exit",
+    "label": "거주 링 복귀",
+    "x": -60,
+    "z": 34,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "S-R",
+    "zone": "S",
+    "kind": "exit",
+    "label": "정비 격납구",
+    "x": -53,
+    "z": -24,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "R01",
+    "zone": "R",
+    "kind": "npc",
+    "label": "단비",
+    "x": 80,
+    "z": 9,
+    "radius": 3.4,
+    "model": "danbi"
+  },
+  {
+    "id": "R02",
+    "zone": "R",
+    "kind": "crate",
+    "label": "보급품 라벨",
+    "x": 70,
+    "z": 15,
+    "radius": 3.4,
+    "model": "box"
+  },
+  {
+    "id": "R03",
+    "zone": "R",
+    "kind": "console",
+    "label": "화물 배전반",
+    "x": 88,
+    "z": 1,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "R04",
+    "zone": "R",
+    "kind": "console",
+    "label": "화물 분기기",
+    "x": 100,
+    "z": 20,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "R05",
+    "zone": "R",
+    "kind": "relay",
+    "label": "로버 백업",
+    "x": 68,
+    "z": -10,
+    "radius": 3.4,
+    "model": "bot"
+  },
+  {
+    "id": "R06",
+    "zone": "R",
+    "kind": "view",
+    "label": "격납고 관제창",
+    "x": 118,
+    "z": 0,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "R-S",
+    "zone": "R",
+    "kind": "exit",
+    "label": "태양광 능선",
+    "x": 44,
+    "z": 2,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "R-O",
+    "zone": "R",
+    "kind": "exit",
+    "label": "분화구 관측구",
+    "x": 58,
+    "z": -34,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "R-H",
+    "zone": "R",
+    "kind": "exit",
+    "label": "거주 링 직결",
+    "x": 53,
+    "z": 28,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "O01",
+    "zone": "O",
+    "kind": "npc",
+    "label": "소명 · 무전",
+    "x": -4,
+    "z": -83,
+    "radius": 3.4,
+    "model": "bot"
+  },
+  {
+    "id": "O02",
+    "zone": "O",
+    "kind": "relay",
+    "label": "광학 자료실",
+    "x": -16,
+    "z": -96,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "O03",
+    "zone": "O",
+    "kind": "console",
+    "label": "중계 안테나",
+    "x": 14,
+    "z": -97,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "O04",
+    "zone": "O",
+    "kind": "view",
+    "label": "음영분지 전망대",
+    "x": -33,
+    "z": -108,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "O05",
+    "zone": "O",
+    "kind": "console",
+    "label": "화물 승강기",
+    "x": 31,
+    "z": -76,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "O06",
+    "zone": "O",
+    "kind": "relay",
+    "label": "최종 전송실",
+    "x": 2,
+    "z": -119,
+    "radius": 3.4,
+    "model": "terminal"
+  },
+  {
+    "id": "O-H",
+    "zone": "O",
+    "kind": "exit",
+    "label": "중앙 거주 링",
+    "x": -22,
+    "z": -55,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "O-R",
+    "zone": "O",
+    "kind": "exit",
+    "label": "정비 격납구",
+    "x": 39,
+    "z": -54,
+    "radius": 3.4,
+    "model": "sensor"
+  },
+  {
+    "id": "H-base34",
+    "zone": "H",
+    "kind": "facility",
+    "model": "spire",
+    "label": "궤도 엘리베이터",
+    "x": -13,
+    "z": 0,
+    "radius": 7
+  },
+  {
+    "id": "H-base35",
+    "zone": "H",
+    "kind": "facility",
+    "model": "habitat",
+    "label": "관측 돔",
+    "x": -13,
+    "z": 34,
+    "radius": 6
+  },
+  {
+    "id": "H-base36",
+    "zone": "H",
+    "kind": "facility",
+    "model": "habitat",
+    "label": "관측 돔",
+    "x": 25,
+    "z": 29,
+    "radius": 6
+  },
+  {
+    "id": "H-base37",
+    "zone": "H",
+    "kind": "facility",
+    "model": "habitat",
+    "label": "관측 돔",
+    "x": -32,
+    "z": 12,
+    "radius": 6
+  },
+  {
+    "id": "S-base38",
+    "zone": "S",
+    "kind": "facility",
+    "model": "array",
+    "label": "태양 전지판",
+    "x": -85,
+    "z": -15,
+    "radius": 6
+  },
+  {
+    "id": "S-base39",
+    "zone": "S",
+    "kind": "facility",
+    "model": "array",
+    "label": "태양 전지판",
+    "x": -102,
+    "z": -5,
+    "radius": 6
+  },
+  {
+    "id": "S-base40",
+    "zone": "S",
+    "kind": "facility",
+    "model": "array",
+    "label": "태양 전지판",
+    "x": -61,
+    "z": -8,
+    "radius": 6
+  },
+  {
+    "id": "R-base41",
+    "zone": "R",
+    "kind": "facility",
+    "model": "hangar",
+    "label": "로버 격납고",
+    "x": 83,
+    "z": -13,
+    "radius": 8
+  },
+  {
+    "id": "R-base42",
+    "zone": "R",
+    "kind": "facility",
+    "model": "habitat",
+    "label": "관측 돔",
+    "x": 103,
+    "z": 4,
+    "radius": 6
+  },
+  {
+    "id": "O-base43",
+    "zone": "O",
+    "kind": "facility",
+    "model": "dish",
+    "label": "안테나",
+    "x": 5,
+    "z": -105,
+    "radius": 5
+  },
+  {
+    "id": "O-base44",
+    "zone": "O",
+    "kind": "facility",
+    "model": "dish",
+    "label": "안테나",
+    "x": -30,
+    "z": -87,
+    "radius": 5
+  },
+  {
+    "id": "O-base45",
+    "zone": "O",
+    "kind": "facility",
+    "model": "habitat",
+    "label": "관측 돔",
+    "x": 12,
+    "z": -69,
+    "radius": 6
+  },
+  {
+    "id": "H-shard-0",
+    "zone": "H",
+    "x": 2.4,
+    "z": 85,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "H-shard-1",
+    "zone": "H",
+    "x": -13,
+    "z": 56,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "H-shard-2",
+    "zone": "H",
+    "x": 32,
+    "z": 57,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "S-shard-3",
+    "zone": "S",
+    "x": -57,
+    "z": 17,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "S-shard-4",
+    "zone": "S",
+    "x": -103,
+    "z": 26,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "S-shard-5",
+    "zone": "S",
+    "x": -90,
+    "z": -33,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "R-shard-6",
+    "zone": "R",
+    "x": 68,
+    "z": 24,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "R-shard-7",
+    "zone": "R",
+    "x": 109,
+    "z": 12,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "R-shard-8",
+    "zone": "R",
+    "x": 70,
+    "z": -25,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "O-shard-9",
+    "zone": "O",
+    "x": -20,
+    "z": -74,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "O-shard-10",
+    "zone": "O",
+    "x": 22,
+    "z": -103,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "O-shard-11",
+    "zone": "O",
+    "x": -3,
+    "z": -120,
+    "kind": "collectible",
+    "model": "shard",
+    "radius": 2.2,
+    "label": "별빛 조각"
+  },
+  {
+    "id": "H-block1",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -8,
+    "z": 69,
+    "radius": 4.4,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block2",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 22,
+    "z": 73,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "H-block3",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -6,
+    "z": 13,
+    "radius": 3.85,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block4",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 10,
+    "z": -18,
+    "radius": 5.1,
+    "model": "residence"
+  },
+  {
+    "id": "H-block5",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 18,
+    "z": -9,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "O-block13",
+    "zone": "O",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 14,
+    "z": -44,
+    "radius": 5.4,
+    "model": "tower"
+  },
+  {
+    "id": "H-block7",
+    "zone": "H",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": 11,
+    "z": 78,
+    "radius": 4.5,
+    "model": "garden"
+  },
+  {
+    "id": "H-block8",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": 2,
+    "z": 56,
+    "radius": 4.5,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block9",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -7,
+    "z": 47,
+    "radius": 4.8,
+    "model": "residence"
+  },
+  {
+    "id": "H-block10",
+    "zone": "H",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -22,
+    "z": 55,
+    "radius": 5.4,
+    "model": "lab"
+  },
+  {
+    "id": "H-block12",
+    "zone": "H",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": 34,
+    "z": 70,
+    "radius": 4.8,
+    "model": "garden"
+  },
+  {
+    "id": "H-block13",
+    "zone": "H",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": -26,
+    "z": 69,
+    "radius": 4.9,
+    "model": "garden"
+  },
+  {
+    "id": "H-block14",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -34,
+    "z": 78,
+    "radius": 4.8,
+    "model": "residence"
+  },
+  {
+    "id": "H-block15",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": 19,
+    "z": 41,
+    "radius": 4.7,
+    "model": "terrace"
+  },
+  {
+    "id": "S-block13",
+    "zone": "S",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -48,
+    "z": 25,
+    "radius": 4.5,
+    "model": "lab"
+  },
+  {
+    "id": "H-block19",
+    "zone": "H",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": 38,
+    "z": 27,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "R-block14",
+    "zone": "R",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 49,
+    "z": 19,
+    "radius": 5.3,
+    "model": "residence"
+  },
+  {
+    "id": "H-block21",
+    "zone": "H",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 27,
+    "z": 4,
+    "radius": 5.3,
+    "model": "tower"
+  },
+  {
+    "id": "H-block25",
+    "zone": "H",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": -21,
+    "z": -12,
+    "radius": 5.2,
+    "model": "tower"
+  },
+  {
+    "id": "H-block26",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -28,
+    "z": -1,
+    "radius": 4.8,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block27",
+    "zone": "H",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": -42,
+    "z": 2,
+    "radius": 5.6,
+    "model": "garden"
+  },
+  {
+    "id": "H-block28",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -35,
+    "z": -11,
+    "radius": 5.5,
+    "model": "residence"
+  },
+  {
+    "id": "H-block29",
+    "zone": "H",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": -16,
+    "z": 104,
+    "radius": 5,
+    "model": "garden"
+  },
+  {
+    "id": "H-block30",
+    "zone": "H",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": 19,
+    "z": 101,
+    "radius": 4.6,
+    "model": "lab"
+  },
+  {
+    "id": "H-block31",
+    "zone": "H",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -22,
+    "z": 115,
+    "radius": 4.7,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block32",
+    "zone": "H",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 33,
+    "z": 100,
+    "radius": 5.4,
+    "model": "tower"
+  },
+  {
+    "id": "H-block33",
+    "zone": "H",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 26,
+    "z": 118,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block1",
+    "zone": "S",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -99,
+    "z": -31,
+    "radius": 5.6,
+    "model": "lab"
+  },
+  {
+    "id": "S-block2",
+    "zone": "S",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": -111,
+    "z": -18,
+    "radius": 5,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block3",
+    "zone": "S",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": -73,
+    "z": -22,
+    "radius": 5.5,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block4",
+    "zone": "S",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": -62,
+    "z": -31,
+    "radius": 5,
+    "model": "tower"
+  },
+  {
+    "id": "S-block5",
+    "zone": "S",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -48,
+    "z": -9,
+    "radius": 4.6,
+    "model": "lab"
+  },
+  {
+    "id": "S-block7",
+    "zone": "S",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -70,
+    "z": 35,
+    "radius": 5.3,
+    "model": "terrace"
+  },
+  {
+    "id": "S-block8",
+    "zone": "S",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": -83,
+    "z": 35,
+    "radius": 5.1,
+    "model": "garden"
+  },
+  {
+    "id": "S-block9",
+    "zone": "S",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -91,
+    "z": 44,
+    "radius": 4.7,
+    "model": "residence"
+  },
+  {
+    "id": "S-block10",
+    "zone": "S",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -115,
+    "z": 9,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block11",
+    "zone": "S",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -102,
+    "z": 40,
+    "radius": 5,
+    "model": "lab"
+  },
+  {
+    "id": "S-block12",
+    "zone": "S",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -125,
+    "z": -7,
+    "radius": 5,
+    "model": "terrace"
+  },
+  {
+    "id": "R-block1",
+    "zone": "R",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": 59,
+    "z": 12,
+    "radius": 5,
+    "model": "terrace"
+  },
+  {
+    "id": "R-block2",
+    "zone": "R",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 69,
+    "z": 40,
+    "radius": 5.3,
+    "model": "residence"
+  },
+  {
+    "id": "R-block3",
+    "zone": "R",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": 80,
+    "z": 30,
+    "radius": 5.6,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block4",
+    "zone": "R",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 94,
+    "z": 37,
+    "radius": 5.2,
+    "model": "tower"
+  },
+  {
+    "id": "R-block5",
+    "zone": "R",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 107,
+    "z": 30,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "R-block6",
+    "zone": "R",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": 118,
+    "z": 19,
+    "radius": 5.4,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block7",
+    "zone": "R",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": 130,
+    "z": 3,
+    "radius": 5.3,
+    "model": "lab"
+  },
+  {
+    "id": "R-block8",
+    "zone": "R",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 130,
+    "z": -17,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "R-block9",
+    "zone": "R",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": 100,
+    "z": -18,
+    "radius": 5,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block10",
+    "zone": "R",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 99,
+    "z": -32,
+    "radius": 5.3,
+    "model": "tower"
+  },
+  {
+    "id": "R-block11",
+    "zone": "R",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": 81,
+    "z": -34,
+    "radius": 5.5,
+    "model": "lab"
+  },
+  {
+    "id": "R-block12",
+    "zone": "R",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": 61,
+    "z": -20,
+    "radius": 4.8,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block13",
+    "zone": "R",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": 51,
+    "z": -10,
+    "radius": 4.7,
+    "model": "garden"
+  },
+  {
+    "id": "O-block1",
+    "zone": "O",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": -46,
+    "z": -88,
+    "radius": 5.6,
+    "model": "residence"
+  },
+  {
+    "id": "O-block2",
+    "zone": "O",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": -46,
+    "z": -102,
+    "radius": 5,
+    "model": "tower"
+  },
+  {
+    "id": "O-block3",
+    "zone": "O",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -20,
+    "z": -110,
+    "radius": 5,
+    "model": "lab"
+  },
+  {
+    "id": "O-block4",
+    "zone": "O",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -7,
+    "z": -102,
+    "radius": 4.6,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block5",
+    "zone": "O",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": -17,
+    "z": -82,
+    "radius": 5,
+    "model": "lab"
+  },
+  {
+    "id": "O-block6",
+    "zone": "O",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": -35,
+    "z": -67,
+    "radius": 5.4,
+    "model": "garden"
+  },
+  {
+    "id": "O-block7",
+    "zone": "O",
+    "kind": "facility",
+    "label": "계단식 생활관",
+    "x": -21,
+    "z": -65,
+    "radius": 4.8,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block8",
+    "zone": "O",
+    "kind": "facility",
+    "label": "궤도 연구동",
+    "x": 22,
+    "z": -82,
+    "radius": 5.5,
+    "model": "lab"
+  },
+  {
+    "id": "O-block9",
+    "zone": "O",
+    "kind": "facility",
+    "label": "승무원 주거동",
+    "x": 37,
+    "z": -91,
+    "radius": 5.4,
+    "model": "residence"
+  },
+  {
+    "id": "O-block10",
+    "zone": "O",
+    "kind": "facility",
+    "label": "항행 관제탑",
+    "x": 31,
+    "z": -110,
+    "radius": 5,
+    "model": "tower"
+  },
+  {
+    "id": "O-block11",
+    "zone": "O",
+    "kind": "facility",
+    "label": "선체 정비동",
+    "x": 16,
+    "z": -122,
+    "radius": 4.6,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block12",
+    "zone": "O",
+    "kind": "facility",
+    "label": "수경 온실",
+    "x": 24,
+    "z": -52,
+    "radius": 4.8,
+    "model": "garden"
+  },
+  {
+    "id": "H-block101",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 온실",
+    "x": -35.5,
+    "z": -29.9,
+    "radius": 5,
+    "model": "garden"
+  },
+  {
+    "id": "H-block102",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제3 정비동",
+    "x": 9.2,
+    "z": -2,
+    "radius": 3.8,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block103",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 주거동",
+    "x": -19.5,
+    "z": -26.1,
+    "radius": 4.4,
+    "model": "residence"
+  },
+  {
+    "id": "H-block104",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제2 주거동",
+    "x": 11.5,
+    "z": 30.8,
+    "radius": 5.1,
+    "model": "residence"
+  },
+  {
+    "id": "H-block105",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제1 정비동",
+    "x": -3.5,
+    "z": -26.2,
+    "radius": 4.6,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block106",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제3 주거동",
+    "x": 42.3,
+    "z": 58.9,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "H-block107",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제1 주거동",
+    "x": -19.1,
+    "z": 11.9,
+    "radius": 3.6,
+    "model": "residence"
+  },
+  {
+    "id": "H-block108",
+    "zone": "H",
+    "kind": "facility",
+    "label": "남문 연구동",
+    "x": -10.2,
+    "z": 117.5,
+    "radius": 5,
+    "model": "lab"
+  },
+  {
+    "id": "H-block109",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제2 연구동",
+    "x": -8.3,
+    "z": -11.5,
+    "radius": 3.6,
+    "model": "lab"
+  },
+  {
+    "id": "H-block110",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 생활관",
+    "x": 33.6,
+    "z": 17.1,
+    "radius": 3.6,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block111",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 온실",
+    "x": 38,
+    "z": 37.8,
+    "radius": 3.7,
+    "model": "garden"
+  },
+  {
+    "id": "H-block112",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제3 생활관",
+    "x": -78,
+    "z": 107.8,
+    "radius": 5.1,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block113",
+    "zone": "H",
+    "kind": "facility",
+    "label": "남문 제2 주거동",
+    "x": 3.8,
+    "z": 136.6,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "H-block114",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제2 생활관",
+    "x": 71.1,
+    "z": 99.2,
+    "radius": 5.2,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block115",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제1 온실",
+    "x": -42.5,
+    "z": 86.8,
+    "radius": 5,
+    "model": "garden"
+  },
+  {
+    "id": "H-block116",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제3 연구동",
+    "x": -61.6,
+    "z": 134.3,
+    "radius": 4.9,
+    "model": "lab"
+  },
+  {
+    "id": "H-block117",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 관제탑",
+    "x": -36.3,
+    "z": 109,
+    "radius": 4.9,
+    "model": "tower"
+  },
+  {
+    "id": "H-block118",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 온실",
+    "x": 65.6,
+    "z": 87.4,
+    "radius": 4.2,
+    "model": "garden"
+  },
+  {
+    "id": "H-block119",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제3 주거동",
+    "x": -77.2,
+    "z": 135.6,
+    "radius": 5.1,
+    "model": "residence"
+  },
+  {
+    "id": "H-block120",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제2 주거동",
+    "x": -29.5,
+    "z": 134.7,
+    "radius": 5.3,
+    "model": "residence"
+  },
+  {
+    "id": "H-block121",
+    "zone": "H",
+    "kind": "facility",
+    "label": "남문 제2 생활관",
+    "x": -11.8,
+    "z": 135.3,
+    "radius": 4.4,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block122",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제5 생활관",
+    "x": 45.4,
+    "z": 131,
+    "radius": 5,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block123",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제4 생활관",
+    "x": 63.3,
+    "z": 118.4,
+    "radius": 4.8,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block124",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제3 정비동",
+    "x": 37.2,
+    "z": 114.8,
+    "radius": 4.8,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block125",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제2 정비동",
+    "x": -63.7,
+    "z": 108.3,
+    "radius": 4.5,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block126",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 연구동",
+    "x": 45.4,
+    "z": 100.8,
+    "radius": 4.9,
+    "model": "lab"
+  },
+  {
+    "id": "H-block127",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제5 생활관",
+    "x": -88.6,
+    "z": 130.1,
+    "radius": 4.2,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block128",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제3 생활관",
+    "x": 79.1,
+    "z": 115.3,
+    "radius": 4.5,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block129",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제1 정비동",
+    "x": -26.1,
+    "z": 101.8,
+    "radius": 3.5,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block130",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제1 연구동",
+    "x": -54.3,
+    "z": 115.8,
+    "radius": 4.7,
+    "model": "lab"
+  },
+  {
+    "id": "H-block131",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 연구동",
+    "x": -53.2,
+    "z": 69.5,
+    "radius": 4,
+    "model": "lab"
+  },
+  {
+    "id": "H-block132",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제2 생활관",
+    "x": -63.7,
+    "z": 85.7,
+    "radius": 4.9,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block133",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제1 정비동",
+    "x": -1.8,
+    "z": 36.7,
+    "radius": 3.6,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block134",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제4 주거동",
+    "x": 29.1,
+    "z": 137.6,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "H-block135",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제4 주거동",
+    "x": 42.8,
+    "z": 75.8,
+    "radius": 3.9,
+    "model": "residence"
+  },
+  {
+    "id": "H-block136",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제6 생활관",
+    "x": -42.8,
+    "z": 132.4,
+    "radius": 5.2,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block137",
+    "zone": "H",
+    "kind": "facility",
+    "label": "남문 제1 주거동",
+    "x": -7.2,
+    "z": 97.5,
+    "radius": 3.7,
+    "model": "residence"
+  },
+  {
+    "id": "H-block138",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제2 연구동",
+    "x": -75.6,
+    "z": 119.7,
+    "radius": 4.1,
+    "model": "lab"
+  },
+  {
+    "id": "H-block139",
+    "zone": "H",
+    "kind": "facility",
+    "label": "남문 제1 생활관",
+    "x": 16.8,
+    "z": 134.7,
+    "radius": 4,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block140",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제1 생활관",
+    "x": -25.2,
+    "z": 85.1,
+    "radius": 3.9,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block141",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제1 연구동",
+    "x": -26,
+    "z": -36.5,
+    "radius": 3.6,
+    "model": "lab"
+  },
+  {
+    "id": "H-block142",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제1 정비동",
+    "x": 31.1,
+    "z": 80.1,
+    "radius": 3.6,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block143",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제1 주거동",
+    "x": 25.7,
+    "z": 92,
+    "radius": 3.6,
+    "model": "residence"
+  },
+  {
+    "id": "H-block144",
+    "zone": "H",
+    "kind": "facility",
+    "label": "중앙 광장 제2 정비동",
+    "x": 57.5,
+    "z": 73.5,
+    "radius": 4,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block145",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제3 연구동",
+    "x": 35.9,
+    "z": -2.4,
+    "radius": 3.8,
+    "model": "lab"
+  },
+  {
+    "id": "H-block146",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제2 온실",
+    "x": -51.7,
+    "z": 104.8,
+    "radius": 3.7,
+    "model": "garden"
+  },
+  {
+    "id": "H-block147",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제2 주거동",
+    "x": 58.7,
+    "z": 130.3,
+    "radius": 4.8,
+    "model": "residence"
+  },
+  {
+    "id": "H-block148",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제1 생활관",
+    "x": 39.2,
+    "z": 91.2,
+    "radius": 3.5,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block149",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제3 주거동",
+    "x": 84.1,
+    "z": 132.8,
+    "radius": 5.2,
+    "model": "residence"
+  },
+  {
+    "id": "H-block150",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제4 정비동",
+    "x": 70.7,
+    "z": 128.2,
+    "radius": 4.5,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block151",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제3 정비동",
+    "x": -31,
+    "z": 120.1,
+    "radius": 3.5,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block152",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제4 주거동",
+    "x": -96.7,
+    "z": 138.4,
+    "radius": 4.3,
+    "model": "residence"
+  },
+  {
+    "id": "H-block153",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제4 생활관",
+    "x": -64.6,
+    "z": 119.2,
+    "radius": 3.9,
+    "model": "terrace"
+  },
+  {
+    "id": "H-block154",
+    "zone": "H",
+    "kind": "facility",
+    "label": "동쪽 능선 제2 정비동",
+    "x": 60.2,
+    "z": 96.8,
+    "radius": 3.6,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block155",
+    "zone": "H",
+    "kind": "facility",
+    "label": "북문 제2 정비동",
+    "x": -28.3,
+    "z": -20.4,
+    "radius": 3.8,
+    "model": "foundry"
+  },
+  {
+    "id": "H-block156",
+    "zone": "H",
+    "kind": "facility",
+    "label": "서쪽 능선 제1 주거동",
+    "x": -51.9,
+    "z": 79.5,
+    "radius": 3.5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block101",
+    "zone": "S",
+    "kind": "facility",
+    "label": "태양광 단지 제1 관제탑",
+    "x": -89.9,
+    "z": 8.3,
+    "radius": 4.6,
+    "model": "tower"
+  },
+  {
+    "id": "S-block102",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 제2 연구동",
+    "x": -109.6,
+    "z": 102.5,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "S-block103",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 제1 주거동",
+    "x": -80.7,
+    "z": 62.5,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block104",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 생활관",
+    "x": -91.9,
+    "z": 81.1,
+    "radius": 5.2,
+    "model": "terrace"
+  },
+  {
+    "id": "S-block105",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 온실",
+    "x": -116.5,
+    "z": -73.8,
+    "radius": 5.3,
+    "model": "garden"
+  },
+  {
+    "id": "S-block106",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 온실",
+    "x": -77.2,
+    "z": -49.3,
+    "radius": 5.2,
+    "model": "garden"
+  },
+  {
+    "id": "S-block107",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 관제탑",
+    "x": -112.6,
+    "z": 84.8,
+    "radius": 5.2,
+    "model": "tower"
+  },
+  {
+    "id": "S-block108",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 제3 주거동",
+    "x": -98.1,
+    "z": 119.9,
+    "radius": 5.2,
+    "model": "residence"
+  },
+  {
+    "id": "S-block109",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 연구동",
+    "x": -93.9,
+    "z": -83.6,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "S-block110",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 관제탑",
+    "x": -113.1,
+    "z": -87.6,
+    "radius": 4.6,
+    "model": "tower"
+  },
+  {
+    "id": "S-block111",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 정비동",
+    "x": -118.7,
+    "z": -109.8,
+    "radius": 4.6,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block112",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제4 정비동",
+    "x": -49.7,
+    "z": -41.5,
+    "radius": 4.3,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block113",
+    "zone": "S",
+    "kind": "facility",
+    "label": "태양광 단지 제2 관제탑",
+    "x": -130,
+    "z": 43.4,
+    "radius": 5.1,
+    "model": "tower"
+  },
+  {
+    "id": "S-block114",
+    "zone": "S",
+    "kind": "facility",
+    "label": "태양광 단지 제2 온실",
+    "x": -119.6,
+    "z": 54,
+    "radius": 5.1,
+    "model": "garden"
+  },
+  {
+    "id": "S-block115",
+    "zone": "S",
+    "kind": "facility",
+    "label": "태양광 단지 제1 온실",
+    "x": -125.7,
+    "z": 5.3,
+    "radius": 4.5,
+    "model": "garden"
+  },
+  {
+    "id": "S-block116",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 제2 주거동",
+    "x": -109.4,
+    "z": 65.7,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block117",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 주거동",
+    "x": -132.2,
+    "z": -92,
+    "radius": 4.5,
+    "model": "residence"
+  },
+  {
+    "id": "S-block118",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 관제탑",
+    "x": -134,
+    "z": -49.7,
+    "radius": 4.9,
+    "model": "tower"
+  },
+  {
+    "id": "S-block119",
+    "zone": "S",
+    "kind": "facility",
+    "label": "태양광 단지 연구동",
+    "x": -122,
+    "z": 24.8,
+    "radius": 4.5,
+    "model": "lab"
+  },
+  {
+    "id": "S-block120",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 정비동",
+    "x": -133.4,
+    "z": -79.2,
+    "radius": 5.2,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block121",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 연구동",
+    "x": -103,
+    "z": -63.1,
+    "radius": 4.8,
+    "model": "lab"
+  },
+  {
+    "id": "S-block122",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제1 생활관",
+    "x": -133.8,
+    "z": -64.4,
+    "radius": 4.7,
+    "model": "terrace"
+  },
+  {
+    "id": "S-block123",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 주거동",
+    "x": -115.7,
+    "z": -57.9,
+    "radius": 5.1,
+    "model": "residence"
+  },
+  {
+    "id": "S-block124",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제4 연구동",
+    "x": -117.2,
+    "z": -34.8,
+    "radius": 4.3,
+    "model": "lab"
+  },
+  {
+    "id": "S-block125",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제3 연구동",
+    "x": -67.5,
+    "z": -59.2,
+    "radius": 5.1,
+    "model": "lab"
+  },
+  {
+    "id": "S-block126",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제3 주거동",
+    "x": -126.2,
+    "z": -20.8,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "S-block127",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제2 생활관",
+    "x": -74.4,
+    "z": -35.6,
+    "radius": 3.8,
+    "model": "terrace"
+  },
+  {
+    "id": "S-block128",
+    "zone": "S",
+    "kind": "facility",
+    "label": "북쪽 전력단지 제3 정비동",
+    "x": -96.9,
+    "z": -51.1,
+    "radius": 4.5,
+    "model": "foundry"
+  },
+  {
+    "id": "S-block129",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 온실",
+    "x": -72.8,
+    "z": 77.4,
+    "radius": 4.6,
+    "model": "garden"
+  },
+  {
+    "id": "S-block130",
+    "zone": "S",
+    "kind": "facility",
+    "label": "호수 서편 제1 연구동",
+    "x": -77.5,
+    "z": 90.8,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "R-block101",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제1 정비동",
+    "x": 81.8,
+    "z": 61.9,
+    "radius": 5.3,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block102",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제2 온실",
+    "x": 75.3,
+    "z": -50.6,
+    "radius": 4.7,
+    "model": "garden"
+  },
+  {
+    "id": "R-block103",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제2 관제탑",
+    "x": 93.4,
+    "z": 111.6,
+    "radius": 4.9,
+    "model": "tower"
+  },
+  {
+    "id": "R-block104",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제1 주거동",
+    "x": 62.5,
+    "z": 59.7,
+    "radius": 4.5,
+    "model": "residence"
+  },
+  {
+    "id": "R-block105",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제2 연구동",
+    "x": 84.6,
+    "z": -76.3,
+    "radius": 5.1,
+    "model": "lab"
+  },
+  {
+    "id": "R-block106",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제1 연구동",
+    "x": 114.2,
+    "z": -97.5,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "R-block107",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제2 주거동",
+    "x": 99,
+    "z": 62,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "R-block108",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제1 온실",
+    "x": 129.6,
+    "z": -110.7,
+    "radius": 5.2,
+    "model": "garden"
+  },
+  {
+    "id": "R-block109",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제1 주거동",
+    "x": 114,
+    "z": -82,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "R-block110",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제4 정비동",
+    "x": 103.2,
+    "z": -49.4,
+    "radius": 4.5,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block111",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제2 온실",
+    "x": 60.5,
+    "z": 24.4,
+    "radius": 3.5,
+    "model": "garden"
+  },
+  {
+    "id": "R-block112",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제2 주거동",
+    "x": 48.8,
+    "z": 35.7,
+    "radius": 3.9,
+    "model": "residence"
+  },
+  {
+    "id": "R-block113",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제3 정비동",
+    "x": 131.6,
+    "z": -56.8,
+    "radius": 5.3,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block114",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제2 정비동",
+    "x": 113.1,
+    "z": -67,
+    "radius": 5.3,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block115",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제3 주거동",
+    "x": 119.1,
+    "z": -38.6,
+    "radius": 5.1,
+    "model": "residence"
+  },
+  {
+    "id": "R-block116",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제1 정비동",
+    "x": 132.2,
+    "z": -90.8,
+    "radius": 4.7,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block117",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제3 정비동",
+    "x": 106.2,
+    "z": 89.2,
+    "radius": 4.5,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block118",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제2 정비동",
+    "x": 76,
+    "z": 81.9,
+    "radius": 3.7,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block119",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제2 온실",
+    "x": 88.8,
+    "z": 85.5,
+    "radius": 4.5,
+    "model": "garden"
+  },
+  {
+    "id": "R-block120",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 생활관",
+    "x": 114,
+    "z": 42.7,
+    "radius": 4.5,
+    "model": "terrace"
+  },
+  {
+    "id": "R-block121",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제2 주거동",
+    "x": 131.8,
+    "z": -77.4,
+    "radius": 4.9,
+    "model": "residence"
+  },
+  {
+    "id": "R-block122",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 관제탑",
+    "x": 101.4,
+    "z": -72.3,
+    "radius": 3.9,
+    "model": "tower"
+  },
+  {
+    "id": "R-block123",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 정비동",
+    "x": 84.3,
+    "z": 45.9,
+    "radius": 4.9,
+    "model": "foundry"
+  },
+  {
+    "id": "R-block124",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제3 온실",
+    "x": 128.9,
+    "z": -29.5,
+    "radius": 4.3,
+    "model": "garden"
+  },
+  {
+    "id": "R-block125",
+    "zone": "R",
+    "kind": "facility",
+    "label": "북쪽 조선소 제3 연구동",
+    "x": 89.1,
+    "z": -53.3,
+    "radius": 5.1,
+    "model": "lab"
+  },
+  {
+    "id": "R-block126",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제3 온실",
+    "x": 104.3,
+    "z": 102.2,
+    "radius": 3.9,
+    "model": "garden"
+  },
+  {
+    "id": "R-block127",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제1 주거동",
+    "x": 61,
+    "z": -5.4,
+    "radius": 3.5,
+    "model": "residence"
+  },
+  {
+    "id": "R-block128",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제1 관제탑",
+    "x": 117.3,
+    "z": 69.4,
+    "radius": 5.2,
+    "model": "tower"
+  },
+  {
+    "id": "R-block129",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제1 온실",
+    "x": 111.8,
+    "z": -6.3,
+    "radius": 4,
+    "model": "garden"
+  },
+  {
+    "id": "R-block130",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제1 연구동",
+    "x": 120.9,
+    "z": 30.4,
+    "radius": 4.5,
+    "model": "lab"
+  },
+  {
+    "id": "R-block131",
+    "zone": "R",
+    "kind": "facility",
+    "label": "남쪽 조선소 제1 온실",
+    "x": 134.3,
+    "z": 47.5,
+    "radius": 4,
+    "model": "garden"
+  },
+  {
+    "id": "R-block132",
+    "zone": "R",
+    "kind": "facility",
+    "label": "격납고 옆 제2 연구동",
+    "x": 102,
+    "z": 44,
+    "radius": 3.6,
+    "model": "lab"
+  },
+  {
+    "id": "O-block101",
+    "zone": "O",
+    "kind": "facility",
+    "label": "북문 온실",
+    "x": -10.8,
+    "z": -50.3,
+    "radius": 4.9,
+    "model": "garden"
+  },
+  {
+    "id": "O-block102",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제3 생활관",
+    "x": -70.5,
+    "z": -80.2,
+    "radius": 4.9,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block103",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제4 연구동",
+    "x": 61.5,
+    "z": -93.5,
+    "radius": 4.9,
+    "model": "lab"
+  },
+  {
+    "id": "O-block104",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제3 정비동",
+    "x": -74.5,
+    "z": -117.1,
+    "radius": 5,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block105",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제4 주거동",
+    "x": -56.5,
+    "z": -53.9,
+    "radius": 3.8,
+    "model": "residence"
+  },
+  {
+    "id": "O-block106",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제6 연구동",
+    "x": 43,
+    "z": -70.9,
+    "radius": 5.2,
+    "model": "lab"
+  },
+  {
+    "id": "O-block107",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제5 연구동",
+    "x": 63.2,
+    "z": -75.4,
+    "radius": 5.1,
+    "model": "lab"
+  },
+  {
+    "id": "O-block108",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제1 생활관",
+    "x": -109.6,
+    "z": -122.7,
+    "radius": 5.3,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block109",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제2 정비동",
+    "x": 79.3,
+    "z": -93.9,
+    "radius": 5.2,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block110",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제2 연구동",
+    "x": -70.4,
+    "z": -104.5,
+    "radius": 5.3,
+    "model": "lab"
+  },
+  {
+    "id": "O-block111",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제2 온실",
+    "x": 114.9,
+    "z": -118.2,
+    "radius": 4.6,
+    "model": "garden"
+  },
+  {
+    "id": "O-block112",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제1 정비동",
+    "x": 93.5,
+    "z": -106,
+    "radius": 5.2,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block113",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 관제탑",
+    "x": -83.5,
+    "z": -131.7,
+    "radius": 5.2,
+    "model": "tower"
+  },
+  {
+    "id": "O-block114",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제4 정비동",
+    "x": -60.6,
+    "z": -88.7,
+    "radius": 4.9,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block115",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제4 연구동",
+    "x": -55.1,
+    "z": -72.8,
+    "radius": 3.8,
+    "model": "lab"
+  },
+  {
+    "id": "O-block116",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 관제탑",
+    "x": 102.2,
+    "z": -123.7,
+    "radius": 5,
+    "model": "tower"
+  },
+  {
+    "id": "O-block117",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제2 연구동",
+    "x": 70,
+    "z": -113.5,
+    "radius": 4.4,
+    "model": "lab"
+  },
+  {
+    "id": "O-block118",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제2 정비동",
+    "x": -48.2,
+    "z": -131.7,
+    "radius": 4.9,
+    "model": "foundry"
+  },
+  {
+    "id": "O-block119",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제2 생활관",
+    "x": -95.8,
+    "z": -109.2,
+    "radius": 5.3,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block120",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 주거동",
+    "x": 83.9,
+    "z": -118.8,
+    "radius": 5.3,
+    "model": "residence"
+  },
+  {
+    "id": "O-block121",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제4 생활관",
+    "x": -41.4,
+    "z": -48.8,
+    "radius": 3.8,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block122",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 생활관",
+    "x": 52.4,
+    "z": -102.2,
+    "radius": 4.3,
+    "model": "terrace"
+  },
+  {
+    "id": "O-block123",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제3 연구동",
+    "x": -104.5,
+    "z": -99,
+    "radius": 4.8,
+    "model": "lab"
+  },
+  {
+    "id": "O-block124",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제2 주거동",
+    "x": -27.5,
+    "z": -121.3,
+    "radius": 5,
+    "model": "residence"
+  },
+  {
+    "id": "O-block125",
+    "zone": "O",
+    "kind": "facility",
+    "label": "북문 주거동",
+    "x": 10.8,
+    "z": -56,
+    "radius": 3.8,
+    "model": "residence"
+  },
+  {
+    "id": "O-block126",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제1 연구동",
+    "x": 44.8,
+    "z": -128.1,
+    "radius": 4.8,
+    "model": "lab"
+  },
+  {
+    "id": "O-block127",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제1 주거동",
+    "x": -96,
+    "z": -130.9,
+    "radius": 4.5,
+    "model": "residence"
+  },
+  {
+    "id": "O-block128",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제1 온실",
+    "x": 58.9,
+    "z": -119.5,
+    "radius": 5.1,
+    "model": "garden"
+  },
+  {
+    "id": "O-block129",
+    "zone": "O",
+    "kind": "facility",
+    "label": "동측 관측소 제3 연구동",
+    "x": 42.4,
+    "z": -109.7,
+    "radius": 4.6,
+    "model": "lab"
+  },
+  {
+    "id": "O-block130",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제1 연구동",
+    "x": -41.9,
+    "z": -112.7,
+    "radius": 4.4,
+    "model": "lab"
+  },
+  {
+    "id": "O-block131",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제3 주거동",
+    "x": -79.7,
+    "z": -94.4,
+    "radius": 4.3,
+    "model": "residence"
+  },
+  {
+    "id": "O-block132",
+    "zone": "O",
+    "kind": "facility",
+    "label": "서측 관측소 제1 정비동",
+    "x": -68.4,
+    "z": -136,
+    "radius": 5.1,
+    "model": "foundry"
+  }
+]

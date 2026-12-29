@@ -1,0 +1,64 @@
+<main id="title" hidden>
+  <div class="sky"></div>
+  <div class="dust" aria-hidden="true"></div>
+  <div class="tools">
+    <button id="sound" class="round" aria-label="소리 끄기" data-icon="VolumeHigh"></button>
+    <button id="expand" class="round" aria-label="전체 화면" data-icon="Expand"></button>
+  </div>
+  <div class="intro">
+    <h1>ASTRANOID</h1>
+    <div class="korean">아스트라노이드</div>
+    <nav aria-label="메인 메뉴">
+      <button id="launch" class="menu-button primary" data-icon="Play" disabled><span>게임 시작</span><i></i></button>
+      <button id="guide" class="menu-button" data-icon="BookOpen">서린의 탐사 수첩</button>
+      <button id="options" class="menu-button" data-icon="Settings">환경 설정</button>
+    </nav>
+  </div>
+  <div class="build">VER. 0.9.0</div>
+  <div class="hints"><kbd>↑</kbd><kbd>↓</kbd> 이동 <kbd>Enter</kbd> 선택</div>
+</main>
+<main id="play" hidden>
+  <div id="render"></div>
+  <div id="points"></div>
+  <button id="beacon" hidden><i></i><span id="metres"></span></button>
+  <div id="hud">
+    <button id="map" aria-label="전체 지도 열기 (M)" title="전체 지도 (M)" aria-haspopup="dialog"><canvas id="radar"></canvas><b>N</b></button>
+    <div class="locality"><div id="region"></div><div id="status"></div></div>
+    <button id="objective"></button>
+    <button id="questLink" title="퀘스트 일지 (J)"></button>
+    <button id="myPlot" hidden><kbd>B</kbd><span></span></button>
+    <div id="routeHud" hidden><span></span><b></b><small></small></div>
+    <button id="baseJob" data-icon="MessageCircle" hidden>가람의 건설 의뢰</button>
+    <button id="dispatch" data-icon="Flag" hidden><span>남쪽 기지 원정</span></button>
+  </div>
+  <div class="tools">
+    <button id="journal" data-icon="BookOpen" class="round" aria-label="기록 일지 (J)" title="기록 일지 (J)"></button>
+    <button id="preferences" data-icon="Settings" class="round" aria-label="환경 설정" title="환경 설정"></button>
+    <button id="pause" data-icon="Menu" class="round" aria-label="일시정지 (Esc)" title="일시정지 (Esc)"></button>
+  </div>
+  <output id="meter" hidden></output>
+  <div id="party" role="group" aria-label="원정대" hidden>
+    <div id="duration"></div>
+    <div class="team">
+      <button id="astra" aria-pressed="false"><kbd>1</kbd>아스트라</button>
+      <button id="danbi" aria-pressed="false" hidden><kbd>2</kbd>단비</button>
+      <button id="daon" aria-pressed="false" hidden><kbd>3</kbd>다온</button>
+    </div>
+    <button id="ability"><kbd>C</kbd><span id="technique"></span><b id="cooldown"></b></button>
+    <button id="meal" hidden><kbd>G</kbd>휴대식</button>
+  </div>
+  <div class="suit"><small id="service" hidden></small><div><b id="pilot">아스트라</b><span>추진력 <strong id="charge">100</strong></span></div><div class="fuel"><i id="energy"></i></div></div>
+  <div class="skills">
+    <button data-icon="Sparkles" id="scan" aria-label="주변 탐색" title="주변 탐색 (Q)"><kbd>Q</kbd></button>
+    <button data-icon="Wind" id="dash" aria-label="달리기" title="달리기 (Shift)"><kbd>Shift</kbd></button>
+    <button data-icon="ArrowUp" id="jump" aria-label="점프" title="점프 / 활공"><kbd>Space</kbd></button>
+  </div>
+  <div id="tips">WASD 이동　·　드래그 시점　·　H 탐사 수첩</div>
+  <div id="pad" aria-hidden="true"><div></div></div>
+  <button id="operate" hidden></button>
+  <button id="panorama" hidden><small>ASTRANOID　 /　 중앙 기지 완공</small>탐사로 돌아가기</button>
+  <div id="travel" role="status" hidden></div>
+</main>
+<dialog id="panel" aria-labelledby="heading"></dialog>
+<dialog id="builder" aria-labelledby="buildTitle"></dialog>
+<div id="notice" role="status"></div>

@@ -1,0 +1,314 @@
+/* The left edge of the orbital path stays clear of the active controls.
+   Only the cover illustration and this dialog are composited over the paused game. */
+#panel.preferences[open] {
+  --sky: #081628;
+  --white: #fff7e8;
+  --gold: #ffd79d;
+  --peach: #ffa065;
+  --mist: #bdccdd;
+  --rule: #afdaff3b;
+  --switch: #8decf0;
+  --edge: max(6.8vw, 29vw - 330px);
+  --rail: 54vw;
+  --radius: min(104dvh, 95vw);
+  --space: clamp(17px, 3.5dvh, 44px);
+  --controlTime: 120ms ease-out;
+  --pageTime: 160ms ease-out;
+  --title: "Batang", "AppleMyungjo", "Noto Serif KR", serif;
+  margin:0; inset:0; width:100vw; height:100dvh; max-width:none; max-height:none;
+  padding:max(env(safe-area-inset-top),4dvh) 0 max(env(safe-area-inset-bottom),4dvh) max(env(safe-area-inset-left),var(--edge));
+  display:grid; grid-template-columns:min(39vw, 660px); grid-template-rows:auto minmax(0,auto) auto;
+  align-content:center; row-gap:var(--space);
+  border:0; border-radius:0; overflow:clip; isolation:isolate;
+  background:var(--sky); color:var(--white); box-shadow:none; animation:prefIn var(--pageTime)
+}
+#panel.preferences::backdrop {background:var(--ink)}
+#panel.preferences:focus {outline:0}
+#panel.preferences[open]::before {
+  content:""; position:absolute; inset:0; z-index:-2; pointer-events:none;
+  background:
+    linear-gradient(90deg,#050f20e8,#0c1e36c2 36%,#0c1d3296 49%,transparent 67%),
+    linear-gradient(0deg,#030b1b96,transparent 24%),
+    url('/art/cover.webp') 72% 35% / cover no-repeat
+}
+#panel.preferences[open]::after {
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse 43% 68% at 27% 46%,#173b5654,transparent),
+    linear-gradient(0deg,#071325ed,transparent 34%)
+}
+#panel.preferences button {
+  background:none; padding:0; margin:0; border:0; border-radius:0; width:auto;
+  min-width:44px; min-height:44px; color:inherit; justify-content:center; filter:none;
+  transition:color var(--controlTime), background-color var(--controlTime)
+}
+#panel.preferences #heading {
+  margin:0; font:700 clamp(34px,min(3.5vw,6.4dvh),62px)/1.2 var(--title);
+  letter-spacing:-.06em; text-shadow:0 3px 20px #051629
+}
+#panel.preferences #heading span {
+  display:flex; gap:14px; align-items:center; margin-bottom:10px; color:var(--gold);
+  font:800 clamp(11px,.85vw,15px)/1.25 Orbitron,sans-serif; letter-spacing:.29em
+}
+#panel.preferences #heading span::after {
+  content:""; width:88px; height:1px; background:linear-gradient(to right,var(--gold),transparent)
+}
+#panel.preferences .close {
+  position:absolute; right:max(env(safe-area-inset-right),3vw); top:max(env(safe-area-inset-top),4dvh);
+  width:48px; height:48px; border-radius:50%; color:var(--white);
+  background:#061427bd; border:1px solid #ffeace99
+}
+#panel.preferences .close:hover {background:var(--white);color:var(--ink)}
+.prefOrbit {
+  --angle: 11deg;
+  position:absolute; top:50%; left:calc(var(--rail) - var(--radius) * 2);
+  transform:translateY(-50%); width:calc(var(--radius) * 2); aspect-ratio:1;
+  border-radius:50%; border:1px solid #ffe1b98c;
+  box-shadow:0 0 0 9px #b7dbff06, 0 0 0 10px #fbe6c129,0 0 45px #378bbb33,inset 0 0 56px #3186ce24;
+  pointer-events:none
+}
+.prefOrbit::before,.prefOrbit::after {
+  content:""; position:absolute; top:50%; right:0; width:9px; height:9px;
+  background:var(--gold); box-shadow:0 0 13px #ffbd7f;
+  transform-origin:calc(4.5px - var(--radius)) 50%;
+  transform:translate(50%,-50%) rotate(-20deg);
+  clip-path:polygon(50% 0,64% 35%,100% 50%,64% 65%,50% 100%,36% 65%,0 50%,36% 35%)
+}
+.prefOrbit::after {transform:translate(50%,-50%) rotate(20deg)}
+#panel.preferences .prefOrbit button {
+  --angleForTab:0deg;
+  position:absolute; pointer-events:auto; right:0; top:50%;
+  transform:translate(calc(50% - var(--radius)),-50%) rotate(var(--angleForTab)) translateX(var(--radius)) rotate(calc(-1 * var(--angleForTab)));
+  width:76px; height:76px;
+  flex-direction:column; gap:8px; font-size:15px; font-weight:700; color:#d9e9ff;
+  text-shadow:0 2px 3px #020913,0 0 7px #07162b; border-radius:50%
+}
+#panel.preferences .prefOrbit button:first-child {--angleForTab:calc(-1 * var(--angle))}
+#panel.preferences .prefOrbit button:last-child {--angleForTab:var(--angle)}
+.prefOrbit button span {
+  position:relative; width:58px; height:58px; flex-shrink:0;
+  border-radius:50%; display:grid; place-items:center;
+  background:radial-gradient(circle at 30% 25%,#243f5c,#0b192d 80%);
+  border:1px solid #bad6ec9e; box-shadow:0 2px 14px #071023b3;
+  transition:transform var(--pageTime), box-shadow var(--pageTime)
+}
+.prefOrbit .icon {width:27px;height:27px}
+#panel.preferences .prefOrbit button[aria-selected=true] {color:var(--gold)}
+.prefOrbit button[aria-selected=true] span {
+  background:linear-gradient(145deg,#fff7d7,var(--gold)); color:#342519;
+  border-color:var(--white); transform:scale(1.1);
+  box-shadow:0 0 0 4px #0c2031,0 0 0 5px #fbd59e,0 0 28px #fb9f667d
+}
+.prefOrbit button[aria-selected=true] span::before {
+  content:""; width:8px; height:8px; transform:rotate(45deg); position:absolute; left:-10px;
+  background:var(--gold); border:2px solid #142033
+}
+.prefOrbit button:hover span {border-color:var(--white); box-shadow:0 0 0 4px #a9e4ed44,0 0 26px #9fccff6b}
+.prefOrbit button:focus-visible {outline:0}
+.prefOrbit button:focus-visible span {outline:2px solid var(--aqua);outline-offset:7px}
+.prefPages {
+  min-height:0; overflow:auto; scrollbar-width:thin; scrollbar-color:#99b6cb82 transparent;
+  margin-inline:-8px; padding-inline:8px; overscroll-behavior:contain;
+  font-size:clamp(16px,min(1.35vw,2.5dvh),21px); line-height:1.4; word-break:keep-all;
+  height:clamp(345px,53dvh,525px); max-height:100%;
+}
+.prefPages section {animation:prefPage var(--pageTime)}
+.prefPages fieldset {border:none; min-inline-size:0; padding:0; margin:0}
+.prefPages legend {padding:0; font-weight:700}
+.prefPages small {display:block; font-size:clamp(13px,min(1.04vw,2dvh),16px); color:var(--mist); margin-top:5px; line-height:1.55}
+#limit {padding-bottom:clamp(12px,2.1dvh,24px)}
+#limit div {display:flex; gap:4px; margin:12px 0 7px}
+#limit label,.prefRow {position:relative; cursor:pointer; touch-action:manipulation; min-height:44px}
+#limit label {flex:1; display:flex}
+#limit label:first-child {flex:1.55}
+#limit input,.prefRow input[type=checkbox] {
+  position:absolute; top:0; left:0; width:1px; height:1px; opacity:0; margin:0
+}
+#limit label span {
+  display:flex; align-items:center; justify-content:center; text-align:center;
+  width:100%; min-height:44px; padding:5px; color:#dfebfa; font-weight:700;
+  font-size:clamp(14px,1.15vw,17px); background:#203b56ab; border-bottom:2px solid #a4cbe48a;
+  transition:background var(--controlTime), color var(--controlTime)
+}
+#limit label:first-child span {border-radius:8px 0 0 0}
+#limit label:last-child span {clip-path:var(--cut)}
+#limit label:hover span {background:#36546d}
+#limit input:checked+span {
+  color:var(--ink); background:linear-gradient(110deg,#ffe7bb,var(--gold));
+  border-bottom-color:var(--peach)
+}
+#limit input:checked+span::before {
+  content:"";width:7px;height:7px;margin-right:10px;background:currentColor;transform:rotate(45deg);flex:none
+}
+#limit input:focus-visible+span,.prefRow:has(:focus-visible) {outline:2px solid var(--aqua);outline-offset:2px}
+.prefRow,.prefKeys,.prefVolume {border-top:1px solid var(--rule)}
+.prefRow,.prefKeys {padding-block:clamp(11px,2.25dvh,26px)}
+.prefRow {
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  transition:background-color var(--controlTime)
+}
+.prefRow:hover,.prefRow:has(:focus-visible) {background:linear-gradient(90deg,transparent,#6caad717 55%,transparent)}
+.prefRow:hover b {color:var(--gold)}
+.prefTrack {
+  flex-shrink:0; display:flex; align-items:center; width:54px; height:28px; padding:3px;
+  border-radius:30px; background:#071427a6; border:1px solid #98afc3;
+  transition:background-color var(--controlTime),border-color var(--controlTime)
+}
+.prefTrack i {
+  display:grid;place-items:center; width:20px;height:20px; border-radius:50%;
+  color:var(--ink); background:var(--mist); transition:transform var(--controlTime)
+}
+.prefTrack .icon {width:16px; height:16px; visibility:hidden}
+.prefRow input:checked+.prefTrack {border-color:var(--switch);background:#225360;box-shadow:0 0 14px #61e8ef16}
+.prefRow input:checked+.prefTrack i {transform:translateX(26px);background:var(--switch)}
+.prefRow input:checked+.prefTrack .icon {visibility:visible}
+
+.prefVolume {display:grid; grid-template-columns:1fr auto; align-items:center; padding-top:var(--space); padding-bottom:10px}
+.prefVolume output {font:700 17px system-ui; font-variant-numeric:tabular-nums; color:var(--switch)}
+.prefVolume input {
+  grid-column:1/-1; appearance:none; height:44px; width:100%; margin:0; cursor:pointer;
+  background:linear-gradient(90deg,var(--switch) var(--level),#71889e var(--level)) center / 100% 4px no-repeat
+}
+.prefVolume input::-webkit-slider-thumb {
+  appearance:none; border-radius:50%; width:20px; height:20px; border:3px solid #17334b;
+  background:var(--white); box-shadow:0 0 0 1px var(--switch)
+}
+.prefVolume input::-moz-range-thumb {
+  border-radius:50%; width:15px; height:15px; border:3px solid #17334b;
+  background:var(--white); box-shadow:0 0 0 1px var(--switch)
+}
+#prefMix:disabled {opacity:.55}
+#prefMix:disabled input {cursor:default}
+.prefKeys dl {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin:12px 0 0; gap:12px 6%;font-size:15px;color:var(--mist)}
+.prefKeys dl div {display:flex;justify-content:space-between;align-items:center;gap:6px}
+.prefKeys dd {margin:0; white-space:nowrap;color:var(--white)}
+.prefFoot {display:flex; align-items:center;gap:21px}
+#panel.preferences #prefDone {
+  position:relative; height:50px; min-width:156px; padding:0 34px;
+  background:linear-gradient(115deg,#ffe3b0,#ffad70); color:var(--ink);
+  font-size:17px; font-weight:800; clip-path:var(--cut); gap:12px;
+  transition:transform var(--controlTime)
+}
+#panel.preferences #prefDone:hover {filter:brightness(1.09);transform:translateY(-2px)}
+#panel.preferences #prefDone:focus-visible {outline:3px solid #102c4c;outline-offset:-5px}
+#prefStatus {color:var(--aqua); font-size:14px; word-break:keep-all}
+@keyframes prefIn {from{opacity:.1}}
+@keyframes prefPage {from{opacity:.25;transform:translateX(-9px)}}
+@media (max-width:1050px), (max-height:580px) {
+  #panel.preferences[open] {--edge:4vw;--rail:57vw;grid-template-columns:44vw}
+  .prefRow,.prefKeys {padding-block:12px}
+  .prefPages {height:350px}
+  .prefKeys dl {font-size:14px}
+  .prefOrbit {--angle:13deg}
+}
+@media (max-width:800px) and (min-height:511px), (max-aspect-ratio:1/1) {
+  #panel.preferences[open] {
+    --edge:clamp(19px,6vw,72px);--space:clamp(12px,2.2dvh,24px);
+    grid-template-columns:minmax(0,560px);grid-template-rows:auto auto minmax(0,auto) auto;
+    justify-content:center; align-content:center;
+    padding-right:max(env(safe-area-inset-right),var(--edge))
+  }
+  #panel.preferences[open]::before {
+    background:linear-gradient(0deg,var(--sky) 18%,#091729f7 50%,#091729ad 74%,#050e2033),
+      url('/art/cover.webp') 66% top / auto max(62dvh,72vw) no-repeat
+  }
+  #panel.preferences[open]::after {background:linear-gradient(90deg,#081427ad,transparent 84%)}
+  #panel.preferences #heading {font-size:32px; margin-right:50px}
+  #panel.preferences #heading span {margin-bottom:7px}
+  #panel.preferences .close {right:max(4vw,env(safe-area-inset-right)); top:max(2.8dvh,env(safe-area-inset-top)); width:44px; height:44px}
+  .prefOrbit {
+    position:relative; top:auto;left:auto; transform:none; display:flex; width:100%; aspect-ratio:auto;
+    border:0;border-radius:0;box-shadow:none;justify-content:space-between;gap:5px;pointer-events:auto
+  }
+  .prefOrbit::before,.prefOrbit::after {display:none}
+  #panel.preferences .prefOrbit button {
+    height:54px; flex:1; width:auto; position:relative; top:auto;right:auto;transform:none;
+    border-radius:0; flex-direction:row; gap:6px; font-size:15px; border-bottom:1px solid #afdaff73;
+    background:linear-gradient(0deg,#071626a3,transparent)
+  }
+  #panel.preferences .prefOrbit button[aria-selected=true] {
+    background:linear-gradient(to top,#faaf6d38,#0914261a);border-color:var(--gold);border-width:0 0 3px
+  }
+  .prefOrbit button span,.prefOrbit button:hover span,.prefOrbit button[aria-selected=true] span {
+    border:0;box-shadow:none;background:none;transform:none;width:24px;height:24px;color:inherit
+  }
+  .prefOrbit button[aria-selected=true] span::before {display:none}
+  .prefOrbit button:focus-visible {outline:2px solid var(--aqua);outline-offset:-2px}
+  .prefOrbit button:focus-visible span {outline:0}
+  .prefOrbit .icon {height:22px; width:22px}
+  .prefPages {height:clamp(340px,46dvh,460px)}
+  .prefRow,.prefKeys {padding-block:clamp(11px,2.05dvh,22px)}
+  .prefFoot {justify-content:space-between}
+  #panel.preferences #prefDone {height:46px;min-width:136px}
+}
+@media(max-width:470px){
+  .prefKeys dl {font-size:13px;gap:12px 5%}
+  .prefKeys dd kbd {font-size:11px;padding-inline:4px}
+  #limit input:checked+span::before {display:none}
+  #limit label span {font-size:14px}
+  .prefRow {gap:8px}
+  .prefPages {font-size:16px}
+}
+@media(max-height:680px) {
+  #panel.preferences[open] {
+    --space:12px; padding-top:max(13px,env(safe-area-inset-top));padding-bottom:max(13px,env(safe-area-inset-bottom))
+  }
+  #panel.preferences #heading {font-size:29px}
+  #panel.preferences #heading span {font-size:10px; margin-bottom:4px}
+  #panel.preferences .prefOrbit button {font-size:14px}
+  .prefPages {height:350px}
+  #panel.preferences #prefDone {min-height:44px;height:44px}
+  .prefPages small {margin-top:3px}
+  .prefRow,.prefKeys {padding-block:10px}
+  #limit {padding-bottom:9px}
+  #limit div {margin:7px 0 4px}
+}
+@media (orientation:landscape) and (max-height:510px) {
+  #panel.preferences[open] {
+    --edge:4vw;--rail:62vw;--space:9px;
+    grid-template-columns:52vw;grid-template-rows:auto minmax(0,auto) auto;
+    justify-content:start;padding-right:0
+  }
+  #panel.preferences[open]::before {
+    background:linear-gradient(90deg,#071527,#08192eed 53%,#04132670 72%,transparent),
+      url('/art/cover.webp') left center / max(112vw,178dvh) auto no-repeat
+  }
+  #panel.preferences #heading {font-size:24px}
+  #panel.preferences #heading span,.prefOrbit::before,.prefOrbit::after {display:none}
+  .prefOrbit {
+    position:absolute;left:var(--rail);top:50%;transform:translate(-50%,-50%);
+    display:flex;flex-direction:column;gap:10px;width:auto;aspect-ratio:auto;
+    border:none;box-shadow:none
+  }
+  #panel.preferences .prefOrbit button {
+    height:64px;width:64px;position:relative;top:auto;right:auto;transform:none;gap:5px;
+    flex-direction:column; background:none;border:0;border-radius:50%
+  }
+  #panel.preferences .prefOrbit button[aria-selected=true] {background:none;border:0}
+  .prefOrbit button span {width:40px; height:40px;border:1px solid var(--muted);background:var(--ink);border-radius:50%}
+  .prefOrbit button[aria-selected=true] span {background:var(--gold);color:var(--ink)}
+  .prefOrbit .icon {width:22px;height:22px}
+  .prefOrbit button[aria-selected=true] span::before {display:none}
+  .prefFoot {justify-content:flex-start}
+  .prefRow,.prefKeys {padding-block:5px}
+  .prefPages {font-size:15px}
+  .prefPages small {margin-top:1px; line-height:1.35}
+  .prefVolume {padding:8px 0 0}
+  .prefKeys dl {margin-top:5px;gap:8px 4%}
+  #limit {padding-bottom:6px}
+  #limit div {margin:4px 0}
+  #meterNote {display:none}
+  #panel.preferences #prefDone {min-width:130px}
+}
+@media (orientation:landscape) and (max-height:355px) {
+  #panel.preferences[open] {
+    --space:6px; padding-block:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-bottom))
+  }
+  #rateHelp, #adaptiveNote {display:none}
+  .prefRow {padding-block:2px}
+}
+@media (prefers-reduced-motion:reduce) {
+  #panel.preferences[open],#panel.preferences * {animation:none;transition:none}
+  #panel.preferences #prefDone:hover {transform:none}
+}
+.reduced #panel.preferences[open],.reduced #panel.preferences * {animation:none;transition:none}
+.reduced #panel.preferences #prefDone:hover {transform:none}

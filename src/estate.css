@@ -1,0 +1,92 @@
+#play.atHome > :not(#render,#estate) {display:none}
+#estate {
+  --glass:linear-gradient(120deg,#0d2132f7,#0d1a2be8);
+  --panelSize:12px;
+  position:absolute; inset:0; pointer-events:none; color:#f8faff; font-size:14px
+}
+#estate button,#estate select {
+  pointer-events:auto; min-height:44px; border-radius:6px; padding:7px 14px;
+  color:inherit; background:#233c52; border:1px solid #fff2;
+  font-weight:700; font-size:14px; transition:background-color var(--fast); white-space:nowrap
+}
+#estate button:hover:not(:disabled) {background:#385b77}
+#estate button[aria-pressed=true] {background:#174c56;color:#a3fbf4;border-color:#69e6e2}
+#estate button:disabled {cursor:default;opacity:.48}
+#estate button.primary {background:#ff9d56; color:#132234; border-color:#ffbc87}
+#estate button.primary:hover:not(:disabled){background:#ffc48a}
+#estate header,#lotView,#lotShelf,#tourHint {position:absolute;display:flex;align-items:center}
+#estate header {
+  left:var(--gutter);right:var(--gutter);top:var(--gutter);justify-content:space-between;gap:10px
+}
+.address,#lotShelf,#lotView,#tourHint {
+  background:var(--glass);border:1px solid var(--line);box-shadow:0 6px 20px #08132836;border-radius:var(--panelSize)
+}
+.address {padding:11px 19px;min-width:175px;border-left:3px solid var(--light)}
+.address small {letter-spacing:.07em;color:var(--aqua);font-weight:700;display:block;margin-bottom:4px}
+.address strong {font-size:20px}
+.address span:not(:empty) {font-size:12px; color:var(--muted); margin-left:14px}
+.lotMenu,#lotOffer,#lotTabs,#lotParts,#lotActions {display:flex;gap:6px;align-items:center}
+#estate .lotMenu button {background:#0d2132e8;box-shadow:0 3px 7px #0002}
+#lotView {right:var(--gutter);top:42%;transform:translateY(-50%);flex-direction:column;gap:4px;padding:5px}
+#lotView button {padding:5px;min-width:45px;width:100%;font-size:20px}
+#lotView #lotReset {font-size:12px}
+#lotShelf {
+  bottom:max(14px,env(safe-area-inset-bottom)); left:50%;transform:translateX(-50%);
+  padding:10px 13px; width:min(590px,96vw); flex-direction:column; gap:9px; pointer-events:auto
+}
+#lotInfo {font-weight:600; color:var(--aqua);line-height:1.4;text-align:center;word-break:keep-all}
+#lotInfo.invalid {color:#ffbe99}
+#toolsBuild {width:100%;display:grid;gap:6px}
+#lotTabs button {min-width:58px;padding:6px 12px;border-color:transparent;background:transparent}
+#lotTabs button[aria-pressed=true] {color:var(--light);border-bottom-color:currentColor;border-radius:0}
+#lotTabs #lotUndo {margin-left:auto;color:var(--muted)}
+#lotTabs #housePlan {color:var(--aqua)}
+#lotParts button {flex:1;padding:6px 10px;line-height:1.4}
+#lotParts small {font-weight:500;display:block;opacity:.85}
+#lotCell {font-variant-numeric:tabular-nums;color:#ffe9b6;font-weight:700;white-space:nowrap;margin:0 auto 0 5px}
+#lotObjects {max-width:34%;font-size:13px}
+#lotActions .primary {min-width:112px}
+#lotRemove {color:#ffc8a4}
+#tourHint {bottom:6%;left:50%;transform:translateX(-50%);padding:10px 16px;white-space:nowrap}
+#tourStick {display:none;position:absolute;left:5vw;bottom:6vh;border-radius:50%;background:#102c436b;width:100px;height:100px;pointer-events:auto;touch-action:none;place-items:center;border:1px solid #fff9}
+#tourStick i {width:48px;height:48px;background:#fff9;border-radius:50%;pointer-events:none}
+@media(pointer:coarse),(max-width:740px){
+  #tourStick {display:grid}
+  #tourHint {display:none}
+}
+@media(max-width:700px),(max-height:540px) {
+  #estate {font-size:12px;--panelSize:8px}
+  #estate header {gap:6px;left:10px;right:10px;top:10px}
+  .address {min-width:0;padding:7px 10px;white-space:nowrap}
+  .address strong {font-size:15px}
+  .address small {font-size:10px;letter-spacing:0}
+  #estate button,#estate select,#lotTabs button {font-size:12px;padding:5px 8px;min-width:0}
+  #estate #lotView button {min-width:44px;font-size:17px;padding:3px}
+  #estate #lotView #lotReset {font-size:11px}
+  #lotShelf {padding:8px;bottom:7px;gap:5px}
+  #lotTabs,#lotParts,#lotActions,#toolsBuild,.lotMenu {gap:4px}
+  #lotView {right:8px;top:40%;padding:3px}
+  #lotActions .primary {min-width:70px}
+  #lotInfo {font-size:12px}
+}
+@media(max-width:535px) {
+  #estate header {align-items:flex-start}
+  .lotMenu {display:grid;grid-template-columns:repeat(2,1fr)}
+  .address span:not(:empty) {display:block; margin:3px 0 0; font-size:11px}
+  #estate .lotMenu button {min-height:38px}
+  #lotShelf {width:98vw}
+  #lotView {top:106px;right:9px;transform:none;flex-direction:row}
+  #estate #lotTabs button {padding-inline:6px}
+}
+@media(max-height:540px) and (orientation:landscape){
+  #estate header {top:6px;left:7px;right:7px}
+  #estate .lotMenu button {min-height:38px}
+  #lotShelf {left:7px;top:64px;bottom:6px;transform:none;width:clamp(225px,32vw,300px);overflow-y:auto;justify-content:safe center}
+  #lotView {top:52%}
+  #lotTabs,#lotOffer,#lotActions {flex-wrap:wrap;justify-content:center}
+  #lotParts {display:grid;grid-template-columns:repeat(3,1fr)}
+  #estate #lotTabs button,#estate #lotParts button,#estate #lotActions button {min-height:34px; padding:3px 6px}
+  #lotTabs #lotUndo {margin:0}
+  #lotActions {justify-content:flex-start}
+  #lotCell {margin-right:auto}
+}

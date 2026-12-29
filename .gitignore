@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+Unreal/Binaries/
+Unreal/Intermediate/
+Unreal/Saved/
+Unreal/DerivedDataCache/
+Unreal/Content/Astro/
+Unreal/Content/World/
+Unreal/.vs/
+Unreal/*.sln

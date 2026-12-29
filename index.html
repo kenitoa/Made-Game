@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050d19">
+    <title>Astranoid · 아스트라노이드</title>
+    <link rel="icon" href="/art/helmet.png" type="image/png">
+    <link rel="preload" href="/art/cover.webp" as="image">
+    <link rel="preload" href="/art/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+  </head>
+  <body>
+    <div id="stream" aria-label="아스트라노이드 실시간 게임" tabindex="-1"></div>
+    <main id="lobby" class="landing">
+      <button id="lobby-expand" aria-label="전체 화면"></button>
+      <section>
+        <h1>ASTRANOID</h1>
+        <p class="subtitle">아스트라노이드</p>
+        <div class="actions">
+          <button id="connect"><span>탐사 시작</span></button>
+          <button id="help">조작 안내</button>
+        </div>
+        <p id="lobby-status" role="status"></p>
+      </section>
+    </main>
+    <dialog id="controls" class="landing" aria-labelledby="controls-heading">
+      <h2 id="controls-heading">탐사 조작 안내</h2>
+      <dl>
+        <dt>W A S D · Shift</dt><dd>이동 · 달리기</dd>
+        <dt>드래그 · 휠</dt><dd>시점 회전 · 거리 조절</dd>
+        <dt>Space</dt><dd>점프 · 공중에서 활공</dd>
+        <dt>E · Q</dt><dd>상호작용 · 탐색</dd>
+        <dt id="guide-keys">T · H</dt><dd id="guide-actions">목표 안내 · 탐사 수첩</dd>
+        <dt id="map-keys">M · J · K · B</dt><dd id="map-actions">지도 · 일지 · 기지 · 내 부지</dd>
+        <dt>1 2 3 · C · G</dt><dd>교대 · 기술 · 휴대식</dd>
+        <dt>Esc</dt><dd>메뉴 닫기 · 일시정지</dd>
+      </dl>
+      <p>터치 화면에서는 왼쪽을 밀어 이동하고 오른쪽을 밀어 시점을 바꿉니다.</p>
+      <form method="dialog"><button>닫기</button></form>
+    </dialog>
+    <script type="module" src="/src/stream.ts"></script>
+  </body>
+</html>
